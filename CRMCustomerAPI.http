@@ -1,0 +1,6 @@
+@CRMCustomerAPI_HostAddress = http://localhost:5010
+
+GET {{CRMCustomerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
