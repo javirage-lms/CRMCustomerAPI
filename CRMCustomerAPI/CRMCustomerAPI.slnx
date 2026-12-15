@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CRMCustomerAPI.csproj" />
+  <Project Path="CRMCustomerAPI.Tests/CRMCustomerAPI.Tests.csproj" />
+</Solution>
